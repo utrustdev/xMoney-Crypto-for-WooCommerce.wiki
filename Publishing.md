@@ -9,7 +9,7 @@ Since we are not yet publishing our plugin directly into WooCommerce marketplace
 6. Go to "Releases" and create a [new Release](https://github.com/utrustdev/utrust-for-woocommerce/releases/new):
     1. The _tag version_ and _release title_ should be the release version (e.g. `v0.1.2`)
     2. The target branch is the one created in step 
-    3. Copy the version changes from the `CHANGELOG
+    3. Copy the version changes from the `CHANGELOG.md`
     4. Upload the new `utrust-for-woocommerce.zip` to the attachments
     5. Click `Publish release`
 7. Optionally, send a message to the UTRUST Support team to communicate this new release to Merchants which use WooCommerce.
