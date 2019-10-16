@@ -5,8 +5,8 @@ Since we are not yet publishing our plugin directly into WooCommerce marketplace
 2. Update the version on `utrust-for-woocommerce.php` line 7
 3. Update `CHANGELOG.md` with all the significant changes since the last version update
 4. Open Pull-request, ask for approval and merge to `master` (Don't delete the branch!)
-5. Download and ZIP the codebase with the name `utrust-for-woocommerce.zip`
-6. Go to "Releases" and create a [new Release](https://github.com/utrustdev/plugin-woocommerce/releases/new):
+5. Download and Zip the codebase with the name `utrust-for-woocommerce.zip`
+6. Go to "Releases" and create a [new Release](https://github.com/utrustdev/utrust-for-woocommerce/releases/new):
     1. The _tag version_ and _release title_ should be the release version (e.g. `v0.1.2`)
     2. The target branch is the one created in step 
     3. Copy the version changes from the `CHANGELOG
