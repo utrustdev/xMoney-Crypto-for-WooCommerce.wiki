@@ -1,4 +1,4 @@
-**Note: This section is only for UTRUST team members or external collaborators with permissions.**
+**Note: This section is only for Utrust team members or external collaborators with permissions.**
 
 Since we are not yet publishing our plugin directly into WooCommerce marketplace, the publishing needs to be done manually. Therefore, to release a new version of the current code on the `master` branch, you'll need to follow these steps:
 1. Update the version on `utrust-for-woocommerce.php` line 7
