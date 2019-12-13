@@ -8,7 +8,7 @@ Since we are not yet publishing our plugin directly into WooCommerce marketplace
 git commit -am "v1.0.0"
 git tag v1.0.0
 git push
-git tag origin v1.0.0
+git push origin v1.0.0
 ```
 This will trigger the GitHub action _create-release_.
 
