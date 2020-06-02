@@ -9,7 +9,7 @@ bin/create-release v1.0.0
 ```
 This will trigger the GitHub action _create-release_.
 
-4. Go to _Releases_ and edit the new release:
+4. Go to [_Releases_](https://github.com/utrustdev/utrust-for-woocommerce/releases) and edit the new release:
     1. Copy the version changes from the `CHANGELOG.md` to the message body
     2. Click `Publish release`
 5. Proceed with uploading the new version to SVN repo
