@@ -13,3 +13,6 @@ This will trigger the GitHub action _create-release_.
     1. Copy the version changes from the `CHANGELOG.md` to the message body
     2. Click `Publish release`
 5. Proceed with uploading the new version to SVN repo
+
+NOTES:
+* `.wordpress-org` folder contains the assets that will be automatically uploaded to the Wordpress SVN repo `assets` folder. 
