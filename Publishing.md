@@ -12,7 +12,7 @@ This will trigger the GitHub action _create-release_.
 4. Go to [_Releases_](https://github.com/utrustdev/utrust-for-woocommerce/releases) and edit the new release:
     1. Copy the version changes from the `CHANGELOG.md` to the message body
     2. Click `Publish release`
-5. Proceed with uploading the new version to SVN repo
+5. Check if the changes are done on the [Wordpress plugin page](https://wordpress.org/plugins/utrust-for-woocommerce/). It should be automatic.
 
 NOTES:
 * `.wordpress-org` folder contains the assets that will be automatically uploaded to the Wordpress SVN repo `assets` folder. 
